@@ -1,10 +1,26 @@
 [
   {
-    "date": "2026-11-29",
-    "topic": "BJP slaps \u2018anti-women\u2019 label on Rahul Gandhi, Congress",
+    "date": "2026-11-30",
+    "topic": "India\u2019s economy is good; I'm a big Modi fan: Trump",
     "source": "The Hindu",
     "mcq": {
-      "question": "BJP slaps \u2018anti-women\u2019 label on Rahul Gandhi, Congress is related to which of the following?",
+      "question": "India\u2019s economy is good; I'm a big Modi fan: Trump is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Economy",
+      "subject": "Economy"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -16,11 +32,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+    "date": "2026-11-30",
+    "topic": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
     "source": "The Hindu",
     "mcq": {
-      "question": "Will follow INDIA bloc on delimitation Bills: National Conference MP is related to which of the following?",
+      "question": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -32,11 +48,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "J&K govt. notifies National Law University with headquarters in Budgam, campus in Jammu",
+    "date": "2026-11-30",
+    "topic": "Mandaviya launches film to mark India\u2019s Olympic campaign",
     "source": "The Hindu",
     "mcq": {
-      "question": "J&K govt. notifies National Law University with headquarters in Budgam, campus in Jammu is related to which of the following?",
+      "question": "Mandaviya launches film to mark India\u2019s Olympic campaign is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -48,11 +64,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials",
+    "date": "2026-11-30",
+    "topic": "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara college event",
     "source": "The Hindu",
     "mcq": {
-      "question": "Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials is related to which of the following?",
+      "question": "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara college event is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -64,11 +80,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "MCC society in Keralam\u2019s Kannur wins national award",
+    "date": "2026-11-30",
+    "topic": "Baramulla man found dead in PoK after \u2018bid to meet deported wife, children\u2019",
     "source": "The Hindu",
     "mcq": {
-      "question": "MCC society in Keralam\u2019s Kannur wins national award is related to which of the following?",
+      "question": "Baramulla man found dead in PoK after \u2018bid to meet deported wife, children\u2019 is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -80,59 +96,27 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
+    "date": "2026-11-30",
+    "topic": "Uttar Pradesh\u2019s imploding household budgets are a crisis in the making",
     "source": "The Hindu",
     "mcq": {
-      "question": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody is related to which of the following?",
+      "question": "Uttar Pradesh\u2019s imploding household budgets are a crisis in the making is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
         "Science & Tech",
         "Defence"
       ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
+      "answer": "Economy",
+      "subject": "Economy"
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "UNITE flags alleged job scam by Salem-based Stackly",
+    "date": "2026-11-30",
+    "topic": "INDIA bloc\u2019s outreach fails to convince Stalin, Pawar against delimitation Bills",
     "source": "The Hindu",
     "mcq": {
-      "question": "UNITE flags alleged job scam by Salem-based Stackly is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "Pungrain case: ED probes role of senior Punjab bureaucrat",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "Pungrain case: ED probes role of senior Punjab bureaucrat is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "Bengal LoP post must go to Trinamool faction with majority MLA support: CM Adhikari",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "Bengal LoP post must go to Trinamool faction with majority MLA support: CM Adhikari is related to which of the following?",
+      "question": "INDIA bloc\u2019s outreach fails to convince Stalin, Pawar against delimitation Bills is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -144,11 +128,27 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Over 900 old voter ID cards found abandoned in sack in Keralam\u2019s Kozhikode",
+    "date": "2026-11-30",
+    "topic": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
     "source": "The Hindu",
     "mcq": {
-      "question": "Over 900 old voter ID cards found abandoned in sack in Keralam\u2019s Kozhikode is related to which of the following?",
+      "question": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Polity",
+      "subject": "Polity"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -160,11 +160,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "No Muslim community member resisted lighting of Karthigai Deepam at \u2018deepathoon\u2019: SC-appointed Receiver",
+    "date": "2026-11-30",
+    "topic": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
     "source": "The Hindu",
     "mcq": {
-      "question": "No Muslim community member resisted lighting of Karthigai Deepam at \u2018deepathoon\u2019: SC-appointed Receiver is related to which of the following?",
+      "question": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -176,11 +176,75 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "DMK\u2019s support for delimitation, stand on Thirupparankundram issue a \u2018double betrayal\u2019: VCK Minister Vanni Arasu",
+    "date": "2026-11-30",
+    "topic": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured",
     "source": "The Hindu",
     "mcq": {
-      "question": "DMK\u2019s support for delimitation, stand on Thirupparankundram issue a \u2018double betrayal\u2019: VCK Minister Vanni Arasu is related to which of the following?",
+      "question": "29 activists held over attempt to protest against Delimitation Bill in Dadar; Marathi Abhyas Kendra chief injured is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Polity",
+      "subject": "Polity"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "Delimitation Bill updates: Fight is on, says Rahul Gandhi ahead of Parliament special session is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Polity",
+      "subject": "Polity"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Polity",
+      "subject": "Polity"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "PM Modi takes swipe at \u2018naraz fufa\u2019 ahead of Parliament debate on delimitation, invokes Bhupen-da\u2019s songs",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "PM Modi takes swipe at \u2018naraz fufa\u2019 ahead of Parliament debate on delimitation, invokes Bhupen-da\u2019s songs is related to which of the following?",
+      "options": [
+        "Economy",
+        "Polity",
+        "Science & Tech",
+        "Defence"
+      ],
+      "answer": "Polity",
+      "subject": "Polity"
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "DMK has betrayed T.N.\u2019s interests on delimitation: Aadhav Arjuna",
+    "source": "The Hindu",
+    "mcq": {
+      "question": "DMK has betrayed T.N.\u2019s interests on delimitation: Aadhav Arjuna is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -192,11 +256,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Environmental conditions could contribute to breast cancer risk: Annamalai",
+    "date": "2026-11-30",
+    "topic": "Govt. sanctions third set of infrastructure projects for local bodies under CM urban mission",
     "source": "The Hindu",
     "mcq": {
-      "question": "Environmental conditions could contribute to breast cancer risk: Annamalai is related to which of the following?",
+      "question": "Govt. sanctions third set of infrastructure projects for local bodies under CM urban mission is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -208,11 +272,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Nainar Nagenthran accuses political forces of using Thirupparankundram for \u2018minority votes\u2019",
+    "date": "2026-11-30",
+    "topic": "A few TNCC leaders say State leadership\u2019s attitude towards the DMK soured the relationship between the parties",
     "source": "The Hindu",
     "mcq": {
-      "question": "Nainar Nagenthran accuses political forces of using Thirupparankundram for \u2018minority votes\u2019 is related to which of the following?",
+      "question": "A few TNCC leaders say State leadership\u2019s attitude towards the DMK soured the relationship between the parties is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -224,11 +288,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Bhupen Hazarika: The voice that gave philosophy a song",
+    "date": "2026-11-30",
+    "topic": "Telangana should strive to become country\u2019s first drug-free State, says Governor Shiv Pratap Shukla",
     "source": "The Hindu",
     "mcq": {
-      "question": "Bhupen Hazarika: The voice that gave philosophy a song is related to which of the following?",
+      "question": "Telangana should strive to become country\u2019s first drug-free State, says Governor Shiv Pratap Shukla is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
@@ -240,75 +304,11 @@
     }
   },
   {
-    "date": "2026-11-29",
-    "topic": "Tamil Nadu government flags Centre\u2019s lack of response on Chennai\u2019s second airport, writes to Cabinet Secretary",
+    "date": "2026-11-30",
+    "topic": "Udhayanidhi unveils gym, children\u2019s play area near Marina",
     "source": "The Hindu",
     "mcq": {
-      "question": "Tamil Nadu government flags Centre\u2019s lack of response on Chennai\u2019s second airport, writes to Cabinet Secretary is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "Traffic restrictions near BIEC for Diljit Dosanjh concert on Sunday is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "Bengaluru Police raid 79 spas in East Division, register cases for violations",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "Bengaluru Police raid 79 spas in East Division, register cases for violations is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "Right to protest: Many detained as demand grows to scrap Freedom Park restriction in Bengaluru",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "Right to protest: Many detained as demand grows to scrap Freedom Park restriction in Bengaluru is related to which of the following?",
-      "options": [
-        "Economy",
-        "Polity",
-        "Science & Tech",
-        "Defence"
-      ],
-      "answer": "General Current Affairs",
-      "subject": "General Current Affairs"
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "topic": "El Ni\u00f1o and north Tamil Nadu\u2019s agrarian crisis",
-    "source": "The Hindu",
-    "mcq": {
-      "question": "El Ni\u00f1o and north Tamil Nadu\u2019s agrarian crisis is related to which of the following?",
+      "question": "Udhayanidhi unveils gym, children\u2019s play area near Marina is related to which of the following?",
       "options": [
         "Economy",
         "Polity",
