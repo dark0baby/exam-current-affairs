@@ -1,221 +1,221 @@
 # Daily Current Affairs – 2026-12-22
 
-## NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand
+## Andhra Pradesh SIR 2026 | Final electoral roll puts total voter count at 3.78 crore
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand is related to which of the following?  
+Q. Andhra Pradesh SIR 2026 | Final electoral roll puts total voter count at 3.78 crore is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Union Home Secretary to take meeting of five States on Mahanadi River water dispute
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Union Home Secretary to take meeting of five States on Mahanadi River water dispute is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Young legal minds disheartened as CLAT counselling suspended
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Young legal minds disheartened as CLAT counselling suspended is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## ‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. ‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Karnataka gives statutory recognition to official State flag and emblem
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Karnataka gives statutory recognition to official State flag and emblem is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Tamil Nadu to reclaim 1,534 acres of unused land at Nanguneri Special Economic Zone
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Tamil Nadu to reclaim 1,534 acres of unused land at Nanguneri Special Economic Zone is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Trial and error: filmmaker Vishal Singh’s death in judicial custody
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Trial and error: filmmaker Vishal Singh’s death in judicial custody is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Curbs tightened on heavy vehicles on Thamarassery ghat road
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Curbs tightened on heavy vehicles on Thamarassery ghat road is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## SFI, CUEU oppose designated protest venue on Calicut varsity campus
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. SFI, CUEU oppose designated protest venue on Calicut varsity campus is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Madras High Court launches e-services through Arattai mobile app
+## Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter
 **Subject:** Polity
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Madras High Court launches e-services through Arattai mobile app is related to which of the following?  
+Q. Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: Polity
 
 ---
-## Fire erupts at gaming zone in Hyderabad, no casualties reported
+## Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Fire erupts at gaming zone in Hyderabad, no casualties reported is related to which of the following?  
+Q. Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’ is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## GMRIT, BSNL ink pact to set up innovation centre
+## No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## Jharkhand Assembly rejects Constitution (132nd Amendment) Bill
 **Subject:** Polity
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. GMRIT, BSNL ink pact to set up innovation centre is related to which of the following?  
+Q. Jharkhand Assembly rejects Constitution (132nd Amendment) Bill is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: Polity
 
 ---
-## Signal jumping, wrong-side driving to invite FIRs in Bengaluru; 125 booked in a week
+## Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Signal jumping, wrong-side driving to invite FIRs in Bengaluru; 125 booked in a week is related to which of the following?  
+Q. Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Assam NRC employees admit errors during updating exercise
-**Subject:** Defence
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Assam NRC employees admit errors during updating exercise is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: Defence
-
----
-## BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court
+## Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths
 **Subject:** Polity
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Encroachers must not be provided with alternative accommodation unless they hand over public property voluntarily: Madras High Court is related to which of the following?  
+Q. Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: Polity
 
 ---
-## Bombay High Court restrains AI platforms from using Shreya Ghoshal’s voice
+## Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Modi on the banner, Charan Singh in the heart: Noorpur readies for PM’s visit is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film
 **Subject:** Polity
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Bombay High Court restrains AI platforms from using Shreya Ghoshal’s voice is related to which of the following?  
+Q. Kerala High Court asks government to report whether car involved in Mangalapuram rape case used unauthorised sun control film is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Karnataka legislature passes resolution rejecting delimitation-linked Constitution amendment amid BJP protests is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## Telangana to aim for hosting bigger sporting events: Revanth Reddy
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Telangana to aim for hosting bigger sporting events: Revanth Reddy is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. DVAC conducts searches at former DMK Minister Sakkarapani’s residence in disproportionate assets case is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## BPCL flags off first consignment of organic manure from Brahmapuram plant to FACT
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. BPCL flags off first consignment of organic manure from Brahmapuram plant to FACT is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## Under-16 national pickleball winners feted
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Under-16 national pickleball winners feted is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States
+**Subject:** Economy
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. FM Sitharaman takes on Opposition on budget planning, rupee, inflation and measures for poll-bound States is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Economy
+
+---
+## Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Uttar Pradesh Assembly polls 2027: Congress, SP move closer to seat-sharing pact is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Keralam headmasters’ union seeks daily-wage posts to replace Census duty absences is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: Polity
 
