@@ -1,133 +1,199 @@
 # Daily Current Affairs – 2026-12-31
 
-## Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases
+## Odisha’s coal town on shaky ground
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases is related to which of the following?  
+Q. Odisha’s coal town on shaky ground is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing
+## Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing is related to which of the following?  
+Q. Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing
+## Oocyte racket: lookout circular issued against Kalvakuntla Shailima
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing is related to which of the following?  
+Q. Oocyte racket: lookout circular issued against Kalvakuntla Shailima is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme
+## Thane Crime Branch arrests ATM fraud accused who targeted people aged above 50; over 25 cases solved
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme is related to which of the following?  
+Q. Thane Crime Branch arrests ATM fraud accused who targeted people aged above 50; over 25 cases solved is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt
+## Bihar to install one lakh biogas plants
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt is related to which of the following?  
+Q. Bihar to install one lakh biogas plants is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Delhi rolls out elaborate New Year security plan, 45 flying squads to patrol; vehicle curbs in Connaught Place
+## Railways (Amendment) Act gets presidential assent
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Railways (Amendment) Act gets presidential assent is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Delhi rolls out elaborate New Year security plan, 45 flying squads to patrol; vehicle curbs in Connaught Place is related to which of the following?  
+Q. J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Icy weather conditions grip Kashmir; Govt. issues advisories on night flights, frozen lakes, slippery roads, offline classes
+## Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Icy weather conditions grip Kashmir; Govt. issues advisories on night flights, frozen lakes, slippery roads, offline classes is related to which of the following?  
+Q. Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate
+## Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate is related to which of the following?  
+Q. Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar
+## Hyderabad rings in 2027 with parties at every turn
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar is related to which of the following?  
+Q. Hyderabad rings in 2027 with parties at every turn is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Bihar Cabinet gives nod for Licchavi University in Vaishali
+## JNTUA V-C conferred with National Technological University Promotion Award
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Bihar Cabinet gives nod for Licchavi University in Vaishali is related to which of the following?  
+Q. JNTUA V-C conferred with National Technological University Promotion Award is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’
+## Inquiry ordered into ‘sexual abuse’ of inmates at Observation Home in Vijayawada
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’ is related to which of the following?  
+Q. Inquiry ordered into ‘sexual abuse’ of inmates at Observation Home in Vijayawada is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
 ---
-## Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna
+## Leopard cub rescued from stray dog attack in Sri Sathya Sai district
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna is related to which of the following?  
+Q. Leopard cub rescued from stray dog attack in Sri Sathya Sai district is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara
+**Subject:** Polity
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: Polity
+
+---
+## Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. Ministry of Information and Broadcasting revokes broadcasting licence of Reporter TV is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## 32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. 32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora is related to which of the following?  
+A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
+Ans: General Current Affairs
+
+---
+## ‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today
+**Subject:** General Current Affairs
+**Why in News:** Key update from The Hindu  
+**Source:** The Hindu
+
+**MCQ:**  
+Q. ‘Namooralle Dudiyona Ba’ campaign to retain farm labour in villages starting today is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
@@ -143,79 +209,13 @@ A. ['Economy', 'Polity', 'Science & Tech', 'Defence']
 Ans: General Current Affairs
 
 ---
-## Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport
+## National security, development complementary pillars of nation-building, says Rajnath Singh
 **Subject:** General Current Affairs
 **Why in News:** Key update from The Hindu  
 **Source:** The Hindu
 
 **MCQ:**  
-Q. Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## TIFR researchers’ study opens door to affordable treatment for rare immune disorder
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. TIFR researchers’ study opens door to affordable treatment for rare immune disorder is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## 296 food establishments inspected, notices issued to 78 in Karnataka
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. 296 food establishments inspected, notices issued to 78 in Karnataka is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: General Current Affairs
-
----
-## Medical condition of three Indians injured in Saudi missile attack improves: Embassy
-**Subject:** Science & Tech
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. Medical condition of three Indians injured in Saudi missile attack improves: Embassy is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: Science & Tech
-
----
-## CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy
-**Subject:** Polity
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy is related to which of the following?  
-A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
-Ans: Polity
-
----
-## When an orphanage shaped Mohammed Kassim’s journey through life
-**Subject:** General Current Affairs
-**Why in News:** Key update from The Hindu  
-**Source:** The Hindu
-
-**MCQ:**  
-Q. When an orphanage shaped Mohammed Kassim’s journey through life is related to which of the following?  
+Q. National security, development complementary pillars of nation-building, says Rajnath Singh is related to which of the following?  
 A. ['Economy', 'Polity', 'Science & Tech', 'Defence']  
 Ans: General Current Affairs
 
